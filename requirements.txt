@@ -1,0 +1,9 @@
+# 웹 자동화
+selenium==4.16.0
+webdriver-manager==4.0.1
+
+# 설정 파일 처리
+python-dotenv==1.0.0
+
+# 유틸리티
+colorama==0.4.6
